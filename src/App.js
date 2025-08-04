@@ -1,23 +1,13 @@
-import logo from './logo.svg';
-import './App.css';
+// src/App.js
+import React from 'react';
+import MultiSelectDropdown from './components/MultiSelectDropdown';
+import parameters from './components/data/parameterData.json'; // ✅ <-- import the JSON file
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h2>Multi-Select Dropdown (Max 10)</h2>
+      <MultiSelectDropdown options={parameters} /> {/* ✅ pass as prop */}
     </div>
   );
 }
